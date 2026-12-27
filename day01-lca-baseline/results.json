@@ -1,0 +1,206 @@
+{
+  "train_rows": 226600,
+  "test_rows": 115452,
+  "chosen_C": 1,
+  "tuning_june": {
+    "1": {
+      "accuracy": 0.8214,
+      "macro_f1": 0.6481
+    },
+    "4": {
+      "accuracy": 0.8208,
+      "macro_f1": 0.6471
+    },
+    "16": {
+      "accuracy": 0.8186,
+      "macro_f1": 0.643
+    }
+  },
+  "test": {
+    "all": {
+      "rows": 115452,
+      "most_common": {
+        "accuracy": 0.4216,
+        "macro_f1": 0.0494
+      },
+      "lookup": {
+        "accuracy": 0.7652,
+        "macro_f1": 0.5321
+      },
+      "model": {
+        "accuracy": 0.8122,
+        "macro_f1": 0.5992
+      }
+    },
+    "seen_titles": {
+      "rows": 86843,
+      "most_common": {
+        "accuracy": 0.3919,
+        "macro_f1": 0.0469
+      },
+      "lookup": {
+        "accuracy": 0.8486,
+        "macro_f1": 0.6524
+      },
+      "model": {
+        "accuracy": 0.8438,
+        "macro_f1": 0.6437
+      }
+    },
+    "new_titles": {
+      "rows": 28609,
+      "most_common": {
+        "accuracy": 0.5118,
+        "macro_f1": 0.0564
+      },
+      "lookup": {
+        "accuracy": 0.5118,
+        "macro_f1": 0.0564
+      },
+      "model": {
+        "accuracy": 0.7161,
+        "macro_f1": 0.4863
+      }
+    }
+  },
+  "per_group": {
+    "BI analyst": {
+      "precision": 0.5421504290762241,
+      "recall": 0.4743816254416961,
+      "f1-score": 0.5060070671378092,
+      "support": 2264.0
+    },
+    "Data scientist": {
+      "precision": 0.5752859553722107,
+      "recall": 0.664069264069264,
+      "f1-score": 0.6164975384306239,
+      "support": 4620.0
+    },
+    "Database": {
+      "precision": 0.8352842809364549,
+      "recall": 0.41469489414694893,
+      "f1-score": 0.5542302357836338,
+      "support": 2409.0
+    },
+    "Financial analyst": {
+      "precision": 0.6881270903010034,
+      "recall": 0.5530913978494624,
+      "f1-score": 0.613263785394933,
+      "support": 1488.0
+    },
+    "Logistics": {
+      "precision": 0.6966824644549763,
+      "recall": 0.5203539823008849,
+      "f1-score": 0.5957446808510638,
+      "support": 565.0
+    },
+    "Management analyst": {
+      "precision": 0.5294117647058824,
+      "recall": 0.3609845031905196,
+      "f1-score": 0.4292682926829268,
+      "support": 1097.0
+    },
+    "Market research": {
+      "precision": 0.6797202797202797,
+      "recall": 0.5792610250297974,
+      "f1-score": 0.6254826254826255,
+      "support": 839.0
+    },
+    "Operations research": {
+      "precision": 0.6794582392776524,
+      "recall": 0.25336700336700335,
+      "f1-score": 0.36909871244635195,
+      "support": 1188.0
+    },
+    "Other": {
+      "precision": 0.8374143952549119,
+      "recall": 0.8818211702827088,
+      "f1-score": 0.8590442832124093,
+      "support": 48672.0
+    },
+    "Project management": {
+      "precision": 0.6340025787437834,
+      "recall": 0.6466278414427954,
+      "f1-score": 0.6402529761904762,
+      "support": 5323.0
+    },
+    "Software": {
+      "precision": 0.8616983240223464,
+      "recall": 0.8873981681778432,
+      "f1-score": 0.8743594394812026,
+      "support": 43454.0
+    },
+    "Systems analyst": {
+      "precision": 0.7054380664652568,
+      "recall": 0.3965468440418907,
+      "f1-score": 0.5077006704113064,
+      "support": 3533.0
+    },
+    "accuracy": 0.8121557010705748,
+    "macro avg": {
+      "precision": 0.6887228223609152,
+      "recall": 0.5527164766117346,
+      "f1-score": 0.5992458589587802,
+      "support": 115452.0
+    },
+    "weighted avg": {
+      "precision": 0.808502541861792,
+      "recall": 0.8121557010705748,
+      "f1-score": 0.8057015861976904,
+      "support": 115452.0
+    }
+  },
+  "top_mistakes": [
+    [
+      "Software",
+      "Other",
+      3392
+    ],
+    [
+      "Other",
+      "Software",
+      3279
+    ],
+    [
+      "Project management",
+      "Other",
+      1166
+    ],
+    [
+      "Other",
+      "Project management",
+      1093
+    ],
+    [
+      "Systems analyst",
+      "Software",
+      899
+    ],
+    [
+      "Software",
+      "Data scientist",
+      643
+    ],
+    [
+      "Data scientist",
+      "Other",
+      636
+    ],
+    [
+      "Systems analyst",
+      "Other",
+      620
+    ],
+    [
+      "Database",
+      "Software",
+      618
+    ],
+    [
+      "Financial analyst",
+      "Other",
+      607
+    ]
+  ],
+  "seconds": 89
+}

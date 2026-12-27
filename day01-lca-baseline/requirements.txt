@@ -1,0 +1,5 @@
+polars
+fastexcel
+scikit-learn>=1.10
+joblib
+pytest
