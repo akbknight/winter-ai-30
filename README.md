@@ -2,7 +2,7 @@
 
 One small project a day, December 22, 2026 to January 10, 2027. Each one is a part of HireSignal, a tool that will read a job posting and return a fit score, what is known about sponsorship, and the resume lines that match.
 
-Every model gets compared with something simpler, on filings it has never seen. Public or synthetic data only.
+Every model gets compared with something simpler, on filings or jobs it has never seen. Public or synthetic data only.
 
 | Day | Question | Answer |
 |---|---|---|
@@ -10,10 +10,11 @@ Every model gets compared with something simpler, on filings it has never seen. 
 | Dec 23 | [Would more data help?](day02-learning-curves/README.md) | A little. Adding the employer's name gained 1.5 points. Adding half again as many filings gained 0.3. |
 | Dec 24 | [Does a hidden layer help?](day03-numpy-net/README.md) | About half a point, for ten times the weights. |
 | Dec 26 | [Does attention help?](day04-self-attention/README.md) | Barely: 81.1%, against 81.0% for averaging the words. |
-| Dec 27 | A mini GPT on public job descriptions | Next |
+| Dec 27 | [Can a small GPT tell which job a line comes from?](day05-mini-gpt/README.md) | 62.4% right out of ten jobs, against 64.4% for counting shared words. Together they get 74.9%. |
+| Dec 28 | A toy mixture of experts | Next |
 
-The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes.
+The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT uses PyTorch.
 
 ## Data
 
-The filings are the Labor Department's [H-1B disclosure files](https://www.dol.gov/agencies/eta/foreign-labor/performance) for April to September 2026. They're too big for this repo. Each day's README says which files it needs and how to run it.
+The filings are the Labor Department's [H-1B disclosure files](https://www.dol.gov/agencies/eta/foreign-labor/performance) for April to September 2026. They're too big for this repo. Day 5 uses the Labor Department's [O*NET 31.1 Database](https://www.onetcenter.org/database.html) of job descriptions, under the CC BY 4.0 license. Each day's README says which files it needs and how to run it.

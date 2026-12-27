@@ -1,0 +1,123 @@
+{
+ "tasks_cut_in_half": 1226,
+ "order": {
+  "counting": {
+   "as_written": {
+    "right": 36.45,
+    "bits": 1.3618
+   },
+   "shuffled": {
+    "right": 35.86,
+    "bits": 1.3704
+   },
+   "gone": {
+    "right": 35.01,
+    "bits": 1.4114
+   }
+  },
+  "gpt": [
+   {
+    "as_written": {
+     "right": 39.2,
+     "bits": 1.346
+    },
+    "shuffled": {
+     "right": 38.71,
+     "bits": 1.3629
+    },
+    "gone": {
+     "right": 35.39,
+     "bits": 1.5031
+    }
+   },
+   {
+    "as_written": {
+     "right": 38.98,
+     "bits": 1.3461
+    },
+    "shuffled": {
+     "right": 38.55,
+     "bits": 1.3624
+    },
+    "gone": {
+     "right": 35.0,
+     "bits": 1.5027
+    }
+   },
+   {
+    "as_written": {
+     "right": 38.81,
+     "bits": 1.348
+    },
+    "shuffled": {
+     "right": 38.21,
+     "bits": 1.3651
+    },
+    "gone": {
+     "right": 34.86,
+     "bits": 1.5032
+    }
+   }
+  ]
+ },
+ "copying": {
+  "real_tasks": {
+   "lines": 1416,
+   "words_each": 13.6,
+   "longest_run": 3.41,
+   "share_in_one_run": 28.3,
+   "run_of_8_or_more": 1.6,
+   "exact_copy": 0.0
+  },
+  "gpt": [
+   {
+    "lines": 385,
+    "words_each": 12.0,
+    "longest_run": 3.89,
+    "share_in_one_run": 36.3,
+    "run_of_8_or_more": 3.6,
+    "exact_copy": 3.6
+   },
+   {
+    "lines": 385,
+    "words_each": 12.5,
+    "longest_run": 3.97,
+    "share_in_one_run": 36.5,
+    "run_of_8_or_more": 3.6,
+    "exact_copy": 3.9
+   },
+   {
+    "lines": 385,
+    "words_each": 12.2,
+    "longest_run": 4.0,
+    "share_in_one_run": 37.0,
+    "run_of_8_or_more": 4.2,
+    "exact_copy": 3.4
+   }
+  ]
+ },
+ "fits_the_job": {
+  "gpt": [
+   52.73,
+   51.95,
+   50.13
+  ]
+ },
+ "examples": {
+  "Budget Analysts": [
+   "Review the accuracy of current and statistical findings to determine amount and accuracy of sales, using computer software.",
+   "Direct activities of workers engaged in selection, and supervise staffing and management and support personnel.",
+   "Prepare and maintain records of shipment by query, and searching reports."
+  ],
+  "Web Developers": [
+   "Test software to ensure proper well as it is operating properly.",
+   "Test Web site content to ensure quality and compliance with established hardware, and software.",
+   "Write and revise Web site content, or application information to ensure effectiveness, and cost needs."
+  ],
+  "Bicycle Repairers": [
+   "Locate and mark patterns on bending materials.",
+   "Measure and tamp patterns on molds or sections of metal or patterns, using rubber screws and chision measuring instruments to verify conformance to specifications.",
+   "Align and secure lower change parts, using hand tools."
+  ]
+ }
+}
