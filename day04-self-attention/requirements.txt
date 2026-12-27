@@ -1,0 +1,7 @@
+numpy
+scipy
+polars
+scikit-learn>=1.10
+joblib
+matplotlib
+pytest
