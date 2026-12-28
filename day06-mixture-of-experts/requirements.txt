@@ -1,0 +1,6 @@
+fastexcel
+matplotlib
+numpy
+polars
+pytest
+torch

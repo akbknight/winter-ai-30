@@ -11,9 +11,10 @@ Every model gets compared with something simpler, on filings or jobs it has neve
 | Dec 24 | [Does a hidden layer help?](day03-numpy-net/README.md) | About half a point, for ten times the weights. |
 | Dec 26 | [Does attention help?](day04-self-attention/README.md) | Barely: 81.1%, against 81.0% for averaging the words. |
 | Dec 27 | [Can a small GPT tell which job a line comes from?](day05-mini-gpt/README.md) | 62.4% right out of ten jobs, against 64.4% for counting shared words. Together they get 74.9%. |
-| Dec 28 | A toy mixture of experts | Next |
+| Dec 28 | [Do 8 experts help a small GPT?](day06-mixture-of-experts/README.md) | A little: 4% better at predicting filings for the same work. A random table beat the learned router, and counting words still named the occupation best. |
+| Dec 29 | A parser that turns a job posting into clean JSON | Next |
 
-The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT uses PyTorch.
+The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT and the mixture of experts use PyTorch.
 
 ## Data
 

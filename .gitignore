@@ -4,4 +4,4 @@ __pycache__/
 .pytest_cache/
 .venv/
 *.pt
-quick.json
+quick*.json

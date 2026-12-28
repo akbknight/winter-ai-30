@@ -1,0 +1,929 @@
+{
+ "filings": {
+  "train": 183220,
+  "check": 23278,
+  "test": 101400
+ },
+ "new_employers": {
+  "check": 3790,
+  "test": 13734
+ },
+ "pieces": 2049,
+ "pieces_read": {
+  "train": 4189330,
+  "check": 532881,
+  "test": 2330077
+ },
+ "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+ "lookup": {
+  "tries": [
+   {
+    "least": 1,
+    "occupation": 67.48,
+    "pay_miss": 12.19
+   },
+   {
+    "least": 2,
+    "occupation": 64.0,
+    "pay_miss": 13.34
+   },
+   {
+    "least": 3,
+    "occupation": 62.66,
+    "pay_miss": 13.95
+   },
+   {
+    "least": 5,
+    "occupation": 61.04,
+    "pay_miss": 14.4
+   },
+   {
+    "least": 10,
+    "occupation": 58.66,
+    "pay_miss": 15.17
+   }
+  ],
+  "use": {
+   "occupation": 1,
+   "pay": 1
+  },
+  "occupation": 60.56,
+  "pay_miss": 12.15,
+  "new_employers": {
+   "occupation": 50.67,
+   "pay_miss": 17.14
+  }
+ },
+ "nets": {
+  "small": {
+   "check_by_dropout": {
+    "0.0": 52.463,
+    "0.1": 56.178
+   },
+   "drop": 0.0,
+   "runs": [
+    {
+     "check_bits": 52.516,
+     "best_step": 3000,
+     "seconds": 148,
+     "weights": 1061888,
+     "at_work": 1061888,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 2.1441,
+       "check_bits": 75.059,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 1.9224,
+       "check_bits": 62.715,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.2375,
+       "check_bits": 56.714,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.5418,
+       "check_bits": 54.356,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.2602,
+       "check_bits": 52.737,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.4423,
+       "check_bits": 52.516,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 50.949,
+      "bits_by_part": {
+       "title": 19.092,
+       "employer": 17.769,
+       "city": 7.925,
+       "occupation": 2.164,
+       "pay": 3.999
+      },
+      "occupation": 65.35,
+      "pay_miss": 10.81,
+      "new_employers": {
+       "bits": 91.472,
+       "occupation": 58.57,
+       "pay_miss": 14.38
+      }
+     }
+    },
+    {
+     "check_bits": 52.369,
+     "best_step": 3000,
+     "seconds": 138,
+     "weights": 1061888,
+     "at_work": 1061888,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 2.0152,
+       "check_bits": 76.053,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 2.0624,
+       "check_bits": 62.928,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.217,
+       "check_bits": 56.863,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.5457,
+       "check_bits": 54.251,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.0958,
+       "check_bits": 52.688,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.2418,
+       "check_bits": 52.369,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 51.042,
+      "bits_by_part": {
+       "title": 19.104,
+       "employer": 17.8,
+       "city": 7.959,
+       "occupation": 2.181,
+       "pay": 3.999
+      },
+      "occupation": 65.29,
+      "pay_miss": 10.78,
+      "new_employers": {
+       "bits": 91.663,
+       "occupation": 58.74,
+       "pay_miss": 14.32
+      }
+     }
+    },
+    {
+     "check_bits": 52.711,
+     "best_step": 3000,
+     "seconds": 147,
+     "weights": 1061888,
+     "at_work": 1061888,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.942,
+       "check_bits": 75.045,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 0.8032,
+       "check_bits": 62.652,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.6494,
+       "check_bits": 57.155,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.5529,
+       "check_bits": 54.45,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.1244,
+       "check_bits": 53.065,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.1154,
+       "check_bits": 52.711,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 51.081,
+      "bits_by_part": {
+       "title": 19.115,
+       "employer": 17.842,
+       "city": 7.956,
+       "occupation": 2.159,
+       "pay": 4.008
+      },
+      "occupation": 65.64,
+      "pay_miss": 10.83,
+      "new_employers": {
+       "bits": 91.383,
+       "occupation": 58.89,
+       "pay_miss": 14.68
+      }
+     }
+    }
+   ]
+  },
+  "experts": {
+   "check_by_dropout": {
+    "0.0": 49.939,
+    "0.1": 51.497
+   },
+   "drop": 0.0,
+   "runs": [
+    {
+     "check_bits": 49.868,
+     "best_step": 2500,
+     "seconds": 310,
+     "weights": 2648576,
+     "at_work": 1066496,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.9855,
+       "check_bits": 69.49,
+       "uneven": [
+        1.01,
+        1.01,
+        1.01,
+        1.0
+       ]
+      },
+      {
+       "step": 1000,
+       "train_loss": 1.6959,
+       "check_bits": 56.22,
+       "uneven": [
+        1.02,
+        1.0,
+        1.01,
+        1.0
+       ]
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.1126,
+       "check_bits": 51.814,
+       "uneven": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.2898,
+       "check_bits": 50.675,
+       "uneven": [
+        1.02,
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.078,
+       "check_bits": 49.868,
+       "uneven": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.1576,
+       "check_bits": 50.045,
+       "uneven": [
+        1.01,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ],
+     "test": {
+      "bits": 48.874,
+      "bits_by_part": {
+       "title": 18.679,
+       "employer": 16.55,
+       "city": 7.544,
+       "occupation": 2.055,
+       "pay": 4.045
+      },
+      "occupation": 66.66,
+      "pay_miss": 10.4,
+      "new_employers": {
+       "bits": 94.628,
+       "occupation": 59.9,
+       "pay_miss": 14.67
+      }
+     }
+    },
+    {
+     "check_bits": 49.848,
+     "best_step": 2500,
+     "seconds": 299,
+     "weights": 2648576,
+     "at_work": 1066496,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.8415,
+       "check_bits": 69.03,
+       "uneven": [
+        1.02,
+        1.01,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "step": 1000,
+       "train_loss": 1.7774,
+       "check_bits": 56.029,
+       "uneven": [
+        1.01,
+        1.01,
+        1.01,
+        1.01
+       ]
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.1097,
+       "check_bits": 52.122,
+       "uneven": [
+        1.05,
+        1.01,
+        1.02,
+        1.0
+       ]
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.2741,
+       "check_bits": 50.528,
+       "uneven": [
+        1.01,
+        1.01,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "step": 2500,
+       "train_loss": 0.9533,
+       "check_bits": 49.848,
+       "uneven": [
+        1.02,
+        1.01,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.0294,
+       "check_bits": 50.004,
+       "uneven": [
+        1.0,
+        1.01,
+        1.0,
+        1.0
+       ]
+      }
+     ],
+     "test": {
+      "bits": 49.031,
+      "bits_by_part": {
+       "title": 18.762,
+       "employer": 16.564,
+       "city": 7.574,
+       "occupation": 2.071,
+       "pay": 4.06
+      },
+      "occupation": 66.45,
+      "pay_miss": 10.35,
+      "new_employers": {
+       "bits": 94.762,
+       "occupation": 59.51,
+       "pay_miss": 14.42
+      }
+     }
+    },
+    {
+     "check_bits": 50.118,
+     "best_step": 2500,
+     "seconds": 309,
+     "weights": 2648576,
+     "at_work": 1066496,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.8218,
+       "check_bits": 70.494,
+       "uneven": [
+        1.02,
+        1.0,
+        1.0,
+        1.01
+       ]
+      },
+      {
+       "step": 1000,
+       "train_loss": 0.7927,
+       "check_bits": 56.854,
+       "uneven": [
+        1.09,
+        1.05,
+        1.07,
+        1.09
+       ]
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.4282,
+       "check_bits": 52.119,
+       "uneven": [
+        1.01,
+        1.01,
+        1.0,
+        1.01
+       ]
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.274,
+       "check_bits": 50.798,
+       "uneven": [
+        1.02,
+        1.0,
+        1.01,
+        1.01
+       ]
+      },
+      {
+       "step": 2500,
+       "train_loss": 0.9897,
+       "check_bits": 50.118,
+       "uneven": [
+        1.02,
+        1.02,
+        1.02,
+        1.0
+       ]
+      },
+      {
+       "step": 3000,
+       "train_loss": 0.9692,
+       "check_bits": 50.304,
+       "uneven": [
+        1.02,
+        1.01,
+        1.01,
+        1.0
+       ]
+      }
+     ],
+     "test": {
+      "bits": 49.068,
+      "bits_by_part": {
+       "title": 18.777,
+       "employer": 16.578,
+       "city": 7.594,
+       "occupation": 2.078,
+       "pay": 4.042
+      },
+      "occupation": 66.41,
+      "pay_miss": 10.33,
+      "new_employers": {
+       "bits": 94.721,
+       "occupation": 58.69,
+       "pay_miss": 14.63
+      }
+     }
+    }
+   ]
+  },
+  "random": {
+   "check_by_dropout": {
+    "0.0": 49.876,
+    "0.1": 49.398
+   },
+   "drop": 0.1,
+   "runs": [
+    {
+     "check_bits": 49.442,
+     "best_step": 3000,
+     "seconds": 258,
+     "weights": 2644480,
+     "at_work": 1062400,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.9553,
+       "check_bits": 66.079,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 1.7956,
+       "check_bits": 55.872,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.2184,
+       "check_bits": 52.218,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.5393,
+       "check_bits": 50.84,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.2935,
+       "check_bits": 49.669,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.4799,
+       "check_bits": 49.442,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 48.135,
+      "bits_by_part": {
+       "title": 18.606,
+       "employer": 16.103,
+       "city": 7.524,
+       "occupation": 1.965,
+       "pay": 3.936
+      },
+      "occupation": 66.86,
+      "pay_miss": 10.41,
+      "new_employers": {
+       "bits": 87.934,
+       "occupation": 61.32,
+       "pay_miss": 14.12
+      }
+     }
+    },
+    {
+     "check_bits": 49.289,
+     "best_step": 3000,
+     "seconds": 244,
+     "weights": 2644480,
+     "at_work": 1062400,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.827,
+       "check_bits": 66.186,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 1.8941,
+       "check_bits": 55.567,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.201,
+       "check_bits": 52.292,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.5393,
+       "check_bits": 50.672,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.1176,
+       "check_bits": 49.597,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.2742,
+       "check_bits": 49.289,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 48.192,
+      "bits_by_part": {
+       "title": 18.641,
+       "employer": 16.103,
+       "city": 7.52,
+       "occupation": 1.977,
+       "pay": 3.95
+      },
+      "occupation": 66.81,
+      "pay_miss": 10.58,
+      "new_employers": {
+       "bits": 88.078,
+       "occupation": 61.5,
+       "pay_miss": 14.39
+      }
+     }
+    },
+    {
+     "check_bits": 49.468,
+     "best_step": 3000,
+     "seconds": 257,
+     "weights": 2644480,
+     "at_work": 1062400,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.8089,
+       "check_bits": 66.611,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 0.7843,
+       "check_bits": 55.851,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.5958,
+       "check_bits": 52.259,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.5418,
+       "check_bits": 50.745,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.1475,
+       "check_bits": 49.745,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.155,
+       "check_bits": 49.468,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 48.178,
+      "bits_by_part": {
+       "title": 18.625,
+       "employer": 16.137,
+       "city": 7.521,
+       "occupation": 1.968,
+       "pay": 3.928
+      },
+      "occupation": 67.02,
+      "pay_miss": 10.4,
+      "new_employers": {
+       "bits": 88.053,
+       "occupation": 61.42,
+       "pay_miss": 14.2
+      }
+     }
+    }
+   ]
+  },
+  "big": {
+   "check_by_dropout": {
+    "0.0": 50.657,
+    "0.1": 54.02
+   },
+   "drop": 0.0,
+   "runs": [
+    {
+     "check_bits": 50.542,
+     "best_step": 3000,
+     "seconds": 208,
+     "weights": 2640896,
+     "at_work": 2640896,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 2.1544,
+       "check_bits": 74.776,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 1.8891,
+       "check_bits": 61.735,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.1903,
+       "check_bits": 54.942,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.4266,
+       "check_bits": 52.296,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.168,
+       "check_bits": 50.669,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.2945,
+       "check_bits": 50.542,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 49.398,
+      "bits_by_part": {
+       "title": 18.819,
+       "employer": 16.764,
+       "city": 7.704,
+       "occupation": 2.11,
+       "pay": 4.001
+      },
+      "occupation": 66.0,
+      "pay_miss": 10.46,
+      "new_employers": {
+       "bits": 92.782,
+       "occupation": 58.82,
+       "pay_miss": 14.83
+      }
+     }
+    },
+    {
+     "check_bits": 50.711,
+     "best_step": 3000,
+     "seconds": 217,
+     "weights": 2640896,
+     "at_work": 2640896,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 2.0107,
+       "check_bits": 75.854,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 2.0194,
+       "check_bits": 61.895,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.1745,
+       "check_bits": 55.109,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.4218,
+       "check_bits": 52.406,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.0215,
+       "check_bits": 50.921,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.1321,
+       "check_bits": 50.711,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 49.579,
+      "bits_by_part": {
+       "title": 18.826,
+       "employer": 16.824,
+       "city": 7.765,
+       "occupation": 2.15,
+       "pay": 4.013
+      },
+      "occupation": 65.26,
+      "pay_miss": 10.52,
+      "new_employers": {
+       "bits": 93.152,
+       "occupation": 58.05,
+       "pay_miss": 14.44
+      }
+     }
+    },
+    {
+     "check_bits": 50.415,
+     "best_step": 3000,
+     "seconds": 220,
+     "weights": 2640896,
+     "at_work": 2640896,
+     "log": [
+      {
+       "step": 500,
+       "train_loss": 1.9413,
+       "check_bits": 75.531,
+       "uneven": []
+      },
+      {
+       "step": 1000,
+       "train_loss": 0.8197,
+       "check_bits": 61.657,
+       "uneven": []
+      },
+      {
+       "step": 1500,
+       "train_loss": 1.5669,
+       "check_bits": 54.789,
+       "uneven": []
+      },
+      {
+       "step": 2000,
+       "train_loss": 1.4155,
+       "check_bits": 51.823,
+       "uneven": []
+      },
+      {
+       "step": 2500,
+       "train_loss": 1.0507,
+       "check_bits": 50.514,
+       "uneven": []
+      },
+      {
+       "step": 3000,
+       "train_loss": 1.0304,
+       "check_bits": 50.415,
+       "uneven": []
+      }
+     ],
+     "test": {
+      "bits": 49.449,
+      "bits_by_part": {
+       "title": 18.792,
+       "employer": 16.739,
+       "city": 7.751,
+       "occupation": 2.136,
+       "pay": 4.032
+      },
+      "occupation": 65.84,
+      "pay_miss": 10.54,
+      "new_employers": {
+       "bits": 92.747,
+       "occupation": 58.77,
+       "pay_miss": 14.31
+      }
+     }
+    }
+   ]
+  }
+ }
+}
