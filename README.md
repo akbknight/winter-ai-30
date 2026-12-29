@@ -12,10 +12,11 @@ Every model gets compared with something simpler, on filings or jobs it has neve
 | Dec 26 | [Does attention help?](day04-self-attention/README.md) | Barely: 81.1%, against 81.0% for averaging the words. |
 | Dec 27 | [Can a small GPT tell which job a line comes from?](day05-mini-gpt/README.md) | 62.4% right out of ten jobs, against 64.4% for counting shared words. Together they get 74.9%. |
 | Dec 28 | [Do 8 experts help a small GPT?](day06-mixture-of-experts/README.md) | A little: 4% better at predicting filings for the same work. A random table beat the learned router, and counting words still named the occupation best. |
-| Dec 29 | A parser that turns a job posting into clean JSON | Next |
+| Dec 29 | [Can rules read the pay and the workplace from a posting as well as a small model?](day07-posting-parser/README.md) | For pay, about: 87.0% exactly right, against 87.5% and 88.0% for two models on a laptop, and 89.5% together. For remote, hybrid or on-site, Nemotron won, 70.5% against 39.5%. |
+| Dec 30 | An agent that reads a public Greenhouse or Lever board | Next |
 
-The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT and the mixture of experts use PyTorch.
+The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT and the mixture of experts use PyTorch. The posting parser is regular expressions, tested against two models run through Ollama.
 
 ## Data
 
-The filings are the Labor Department's [H-1B disclosure files](https://www.dol.gov/agencies/eta/foreign-labor/performance) for April to September 2026. They're too big for this repo. Day 5 uses the Labor Department's [O*NET 31.1 Database](https://www.onetcenter.org/database.html) of job descriptions, under the CC BY 4.0 license. Each day's README says which files it needs and how to run it.
+The filings are the Labor Department's [H-1B disclosure files](https://www.dol.gov/agencies/eta/foreign-labor/performance) for April to September 2026. They're too big for this repo. Day 5 uses the Labor Department's [O*NET 31.1 Database](https://www.onetcenter.org/database.html) of job descriptions, under the CC BY 4.0 license. Day 7 reads the public job feeds of [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) and [Lever](https://github.com/lever/postings-api); the postings belong to the employers, so only counts and scores are kept here. Each day's README says which files it needs and how to run it.

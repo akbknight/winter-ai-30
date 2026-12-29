@@ -1,0 +1,215 @@
+{
+ "set": "dev",
+ "counts": {
+  "postings": 41332,
+  "boards": 1020,
+  "us_postings": 25579,
+  "us_with_usd_pay": 13773,
+  "pay_in_text": 2416,
+  "dollar_sign_but_other_numbers": 3324,
+  "us_with_workplace": 23725,
+  "workplace_mix": {
+   "remote": 4177,
+   "hybrid": 5914,
+   "onsite": 13634
+  },
+  "dev_pay_pool": 398,
+  "dev_workplace_pool": 2054,
+  "dev_postings": 119,
+  "dev_boards": 87,
+  "test_pay_pool": 663,
+  "test_workplace_pool": 3742,
+  "test_postings": 393,
+  "test_boards": 246
+ },
+ "methods": {
+  "rules": {
+   "pay": {
+    "n": 60,
+    "right": 59,
+    "share": 0.9833,
+    "outcomes": {
+     "right": 59,
+     "wrong numbers": 1
+    }
+   },
+   "workplace": {
+    "n": 60,
+    "right": 31,
+    "share": 0.5167,
+    "answered": 33,
+    "right_when_answered": 0.9394,
+    "confusion": {
+     "onsite -> onsite": 15,
+     "onsite -> unknown": 14,
+     "remote -> unknown": 5,
+     "remote -> remote": 13,
+     "hybrid -> unknown": 8,
+     "hybrid -> hybrid": 3,
+     "onsite -> hybrid": 2
+    }
+   }
+  },
+  "nemotron-3-nano:4b": {
+   "pay": {
+    "n": 60,
+    "right": 54,
+    "share": 0.9,
+    "outcomes": {
+     "right": 54,
+     "wrong numbers": 6
+    }
+   },
+   "workplace": {
+    "n": 60,
+    "right": 46,
+    "share": 0.7667,
+    "answered": 59,
+    "right_when_answered": 0.7797,
+    "confusion": {
+     "onsite -> onsite": 29,
+     "remote -> onsite": 2,
+     "remote -> remote": 15,
+     "hybrid -> onsite": 9,
+     "remote -> unknown": 1,
+     "hybrid -> hybrid": 2,
+     "onsite -> remote": 1,
+     "onsite -> hybrid": 1
+    }
+   }
+  },
+  "rules, then nemotron-3-nano:4b": {
+   "pay": {
+    "n": 60,
+    "right": 59,
+    "share": 0.9833,
+    "outcomes": {
+     "right": 59,
+     "wrong numbers": 1
+    }
+   },
+   "workplace": {
+    "n": 60,
+    "right": 46,
+    "share": 0.7667,
+    "answered": 59,
+    "right_when_answered": 0.7797,
+    "confusion": {
+     "onsite -> onsite": 28,
+     "remote -> onsite": 2,
+     "remote -> remote": 15,
+     "hybrid -> onsite": 8,
+     "remote -> unknown": 1,
+     "hybrid -> hybrid": 3,
+     "onsite -> remote": 1,
+     "onsite -> hybrid": 2
+    }
+   }
+  },
+  "qwen3:4b-instruct-2507-q4_K_M": {
+   "pay": {
+    "n": 60,
+    "right": 52,
+    "share": 0.8667,
+    "outcomes": {
+     "wrong numbers": 7,
+     "right": 52,
+     "said none": 1
+    }
+   },
+   "workplace": {
+    "n": 60,
+    "right": 35,
+    "share": 0.5833,
+    "answered": 46,
+    "right_when_answered": 0.7609,
+    "confusion": {
+     "onsite -> onsite": 18,
+     "onsite -> remote": 2,
+     "remote -> unknown": 2,
+     "onsite -> unknown": 8,
+     "remote -> remote": 14,
+     "hybrid -> onsite": 3,
+     "hybrid -> unknown": 4,
+     "hybrid -> hybrid": 3,
+     "onsite -> hybrid": 3,
+     "remote -> onsite": 1,
+     "remote -> hybrid": 1,
+     "hybrid -> remote": 1
+    }
+   }
+  },
+  "rules, then qwen3:4b-instruct-2507-q4_K_M": {
+   "pay": {
+    "n": 60,
+    "right": 59,
+    "share": 0.9833,
+    "outcomes": {
+     "right": 59,
+     "wrong numbers": 1
+    }
+   },
+   "workplace": {
+    "n": 60,
+    "right": 38,
+    "share": 0.6333,
+    "answered": 48,
+    "right_when_answered": 0.7917,
+    "confusion": {
+     "onsite -> onsite": 20,
+     "onsite -> remote": 2,
+     "remote -> unknown": 2,
+     "onsite -> unknown": 6,
+     "remote -> remote": 15,
+     "hybrid -> onsite": 3,
+     "hybrid -> unknown": 4,
+     "hybrid -> hybrid": 3,
+     "onsite -> hybrid": 3,
+     "remote -> onsite": 1,
+     "hybrid -> remote": 1
+    }
+   }
+  },
+  "always \"onsite\"": {
+   "pay": {
+    "n": 60,
+    "right": 0,
+    "share": 0.0,
+    "outcomes": {
+     "said none": 60
+    }
+   },
+   "workplace": {
+    "n": 60,
+    "right": 31,
+    "share": 0.5167,
+    "answered": 60,
+    "right_when_answered": 0.5167,
+    "confusion": {
+     "onsite -> onsite": 31,
+     "remote -> onsite": 18,
+     "hybrid -> onsite": 11
+    }
+   }
+  }
+ },
+ "median_seconds_per_posting": {
+  "rules": 0.00182,
+  "nemotron-3-nano:4b": 0.842,
+  "qwen3:4b-instruct-2507-q4_K_M": 0.877
+ },
+ "setup": {
+  "card": "NVIDIA GeForce RTX 3070 Ti Laptop GPU, 8192 MiB",
+  "ollama": "0.40.25",
+  "models": {
+   "nemotron-3-nano:4b": {
+    "parameters": "4.0B",
+    "quantization": "Q4_K_M"
+   },
+   "qwen3:4b-instruct-2507-q4_K_M": {
+    "parameters": "4.0B",
+    "quantization": "Q4_K_M"
+   }
+  }
+ }
+}

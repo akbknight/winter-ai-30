@@ -1,0 +1,15 @@
+Data Analyst, Supply Chain
+Harbor Lane Foods (a made-up company for this example)
+
+Harbor Lane Foods raised $40 million last year to open two new kitchens.
+
+What you'll do
+- Build weekly dashboards for 12 warehouses in Power BI
+- Write SQL to track late deliveries and spoiled stock
+- Work with the planning team on the monthly demand forecast
+
+Where you'll work
+This is a hybrid role: three days a week in our Columbus, Ohio office.
+
+Pay and benefits
+The base salary range for this role is $68,000 - $82,000 per year. You'll also get a $2,000 yearly learning stipend and a 401(k) match.
