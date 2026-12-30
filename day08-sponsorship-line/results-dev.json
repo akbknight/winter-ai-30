@@ -1,0 +1,229 @@
+{
+ "set": "dev",
+ "answer_key": {
+  "not said": 16,
+  "no": 31,
+  "yes": 3
+ },
+ "counts": {
+  "postings": 62765,
+  "boards": 1741,
+  "by_system": {
+   "ashby": 16142,
+   "lever": 8080,
+   "greenhouse": 38543
+  },
+  "groups": {
+   "weak": 21282,
+   "strong": 11095,
+   "none": 30388
+  },
+  "dev": {
+   "postings": 50,
+   "boards": 41,
+   "groups": {
+    "strong": 30,
+    "weak": 20
+   },
+   "pool": {
+    "weak": 9197,
+    "strong": 3035,
+    "none": 10346
+   }
+  },
+  "test": {
+   "postings": 200,
+   "boards": 133,
+   "groups": {
+    "weak": 80,
+    "strong": 120
+   },
+   "pool": {
+    "weak": 12085,
+    "strong": 8060,
+    "none": 20042
+   }
+  }
+ },
+ "methods": {
+  "rules": {
+   "n": 50,
+   "right": 50,
+   "share": 1.0,
+   "no": {
+    "said": 31,
+    "real": 31,
+    "right": 31,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "yes": {
+    "said": 3,
+    "real": 3,
+    "right": 3,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "by_group": {
+    "strong": 1.0,
+    "weak": 1.0
+   },
+   "confusion": {}
+  },
+  "nemotron-3-nano:4b": {
+   "n": 50,
+   "right": 39,
+   "share": 0.78,
+   "no": {
+    "said": 23,
+    "real": 31,
+    "right": 22,
+    "precision": 0.9565,
+    "recall": 0.7097
+   },
+   "yes": {
+    "said": 5,
+    "real": 3,
+    "right": 3,
+    "precision": 0.6,
+    "recall": 1.0
+   },
+   "by_group": {
+    "strong": 0.8,
+    "weak": 0.75
+   },
+   "confusion": {
+    "no -> not said": 8,
+    "no -> yes": 1,
+    "not said -> yes": 1,
+    "not said -> no": 1
+   }
+  },
+  "rules, then nemotron-3-nano:4b": {
+   "n": 50,
+   "right": 48,
+   "share": 0.96,
+   "no": {
+    "said": 32,
+    "real": 31,
+    "right": 31,
+    "precision": 0.9688,
+    "recall": 1.0
+   },
+   "yes": {
+    "said": 4,
+    "real": 3,
+    "right": 3,
+    "precision": 0.75,
+    "recall": 1.0
+   },
+   "by_group": {
+    "strong": 0.9667,
+    "weak": 0.95
+   },
+   "confusion": {
+    "not said -> yes": 1,
+    "not said -> no": 1
+   }
+  },
+  "qwen3:4b-instruct-2507-q4_K_M": {
+   "n": 50,
+   "right": 42,
+   "share": 0.84,
+   "no": {
+    "said": 24,
+    "real": 31,
+    "right": 24,
+    "precision": 1.0,
+    "recall": 0.7742
+   },
+   "yes": {
+    "said": 4,
+    "real": 3,
+    "right": 3,
+    "precision": 0.75,
+    "recall": 1.0
+   },
+   "by_group": {
+    "strong": 0.9667,
+    "weak": 0.65
+   },
+   "confusion": {
+    "no -> not said": 7,
+    "not said -> yes": 1
+   }
+  },
+  "rules, then qwen3:4b-instruct-2507-q4_K_M": {
+   "n": 50,
+   "right": 49,
+   "share": 0.98,
+   "no": {
+    "said": 31,
+    "real": 31,
+    "right": 31,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "yes": {
+    "said": 4,
+    "real": 3,
+    "right": 3,
+    "precision": 0.75,
+    "recall": 1.0
+   },
+   "by_group": {
+    "strong": 0.9667,
+    "weak": 1.0
+   },
+   "confusion": {
+    "not said -> yes": 1
+   }
+  },
+  "always \"no\"": {
+   "n": 50,
+   "right": 31,
+   "share": 0.62,
+   "no": {
+    "said": 50,
+    "real": 31,
+    "right": 31,
+    "precision": 0.62,
+    "recall": 1.0
+   },
+   "yes": {
+    "said": 0,
+    "real": 3,
+    "right": 0,
+    "precision": null,
+    "recall": 0.0
+   },
+   "by_group": {
+    "strong": 0.5667,
+    "weak": 0.7
+   },
+   "confusion": {
+    "not said -> no": 16,
+    "yes -> no": 3
+   }
+  }
+ },
+ "median_seconds_per_posting": {
+  "rules": 0.00143,
+  "nemotron-3-nano:4b": 0.858,
+  "qwen3:4b-instruct-2507-q4_K_M": 1.052
+ },
+ "setup": {
+  "card": "NVIDIA GeForce RTX 3070 Ti Laptop GPU, 8192 MiB",
+  "ollama": "0.40.25",
+  "models": {
+   "nemotron-3-nano:4b": {
+    "parameters": "4.0B",
+    "quantization": "Q4_K_M"
+   },
+   "qwen3:4b-instruct-2507-q4_K_M": {
+    "parameters": "4.0B",
+    "quantization": "Q4_K_M"
+   }
+  }
+ }
+}

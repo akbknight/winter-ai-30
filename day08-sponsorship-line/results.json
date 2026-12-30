@@ -1,0 +1,242 @@
+{
+ "set": "test",
+ "answer_key": {
+  "no": 101,
+  "yes": 12,
+  "not said": 87
+ },
+ "counts": {
+  "postings": 62765,
+  "boards": 1741,
+  "by_system": {
+   "ashby": 16142,
+   "lever": 8080,
+   "greenhouse": 38543
+  },
+  "groups": {
+   "weak": 21282,
+   "strong": 11095,
+   "none": 30388
+  },
+  "dev": {
+   "postings": 50,
+   "boards": 41,
+   "groups": {
+    "strong": 30,
+    "weak": 20
+   },
+   "pool": {
+    "weak": 9197,
+    "strong": 3035,
+    "none": 10346
+   }
+  },
+  "test": {
+   "postings": 200,
+   "boards": 133,
+   "groups": {
+    "weak": 80,
+    "strong": 120
+   },
+   "pool": {
+    "weak": 12085,
+    "strong": 8060,
+    "none": 20042
+   }
+  }
+ },
+ "methods": {
+  "rules": {
+   "n": 200,
+   "right": 181,
+   "share": 0.905,
+   "no": {
+    "said": 101,
+    "real": 101,
+    "right": 94,
+    "precision": 0.9307,
+    "recall": 0.9307
+   },
+   "yes": {
+    "said": 7,
+    "real": 12,
+    "right": 4,
+    "precision": 0.5714,
+    "recall": 0.3333
+   },
+   "by_group": {
+    "strong": 0.875,
+    "weak": 0.95
+   },
+   "confusion": {
+    "no -> not said": 4,
+    "not said -> no": 4,
+    "no -> yes": 3,
+    "yes -> not said": 5,
+    "yes -> no": 3
+   }
+  },
+  "nemotron-3-nano:4b": {
+   "n": 200,
+   "right": 170,
+   "share": 0.85,
+   "no": {
+    "said": 82,
+    "real": 101,
+    "right": 79,
+    "precision": 0.9634,
+    "recall": 0.7822
+   },
+   "yes": {
+    "said": 14,
+    "real": 12,
+    "right": 10,
+    "precision": 0.7143,
+    "recall": 0.8333
+   },
+   "by_group": {
+    "strong": 0.8333,
+    "weak": 0.875
+   },
+   "confusion": {
+    "no -> not said": 21,
+    "yes -> not said": 2,
+    "not said -> yes": 3,
+    "no -> yes": 1,
+    "not said -> no": 3
+   }
+  },
+  "rules, then nemotron-3-nano:4b": {
+   "n": 200,
+   "right": 181,
+   "share": 0.905,
+   "no": {
+    "said": 107,
+    "real": 101,
+    "right": 97,
+    "precision": 0.9065,
+    "recall": 0.9604
+   },
+   "yes": {
+    "said": 13,
+    "real": 12,
+    "right": 7,
+    "precision": 0.5385,
+    "recall": 0.5833
+   },
+   "by_group": {
+    "strong": 0.875,
+    "weak": 0.95
+   },
+   "confusion": {
+    "not said -> no": 7,
+    "no -> yes": 3,
+    "yes -> not said": 2,
+    "not said -> yes": 3,
+    "no -> not said": 1,
+    "yes -> no": 3
+   }
+  },
+  "qwen3:4b-instruct-2507-q4_K_M": {
+   "n": 200,
+   "right": 185,
+   "share": 0.925,
+   "no": {
+    "said": 86,
+    "real": 101,
+    "right": 86,
+    "precision": 1.0,
+    "recall": 0.8515
+   },
+   "yes": {
+    "said": 12,
+    "real": 12,
+    "right": 12,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "by_group": {
+    "strong": 0.95,
+    "weak": 0.8875
+   },
+   "confusion": {
+    "no -> not said": 15
+   }
+  },
+  "rules, then qwen3:4b-instruct-2507-q4_K_M": {
+   "n": 200,
+   "right": 189,
+   "share": 0.945,
+   "no": {
+    "said": 104,
+    "real": 101,
+    "right": 97,
+    "precision": 0.9327,
+    "recall": 0.9604
+   },
+   "yes": {
+    "said": 12,
+    "real": 12,
+    "right": 9,
+    "precision": 0.75,
+    "recall": 0.75
+   },
+   "by_group": {
+    "strong": 0.9167,
+    "weak": 0.9875
+   },
+   "confusion": {
+    "not said -> no": 4,
+    "no -> yes": 3,
+    "yes -> no": 3,
+    "no -> not said": 1
+   }
+  },
+  "always \"no\"": {
+   "n": 200,
+   "right": 101,
+   "share": 0.505,
+   "no": {
+    "said": 200,
+    "real": 101,
+    "right": 101,
+    "precision": 0.505,
+    "recall": 1.0
+   },
+   "yes": {
+    "said": 0,
+    "real": 12,
+    "right": 0,
+    "precision": null,
+    "recall": 0.0
+   },
+   "by_group": {
+    "strong": 0.575,
+    "weak": 0.4
+   },
+   "confusion": {
+    "yes -> no": 12,
+    "not said -> no": 87
+   }
+  }
+ },
+ "median_seconds_per_posting": {
+  "rules": 0.00153,
+  "nemotron-3-nano:4b": 0.885,
+  "qwen3:4b-instruct-2507-q4_K_M": 0.893
+ },
+ "setup": {
+  "card": "NVIDIA GeForce RTX 3070 Ti Laptop GPU, 8192 MiB",
+  "ollama": "0.40.25",
+  "models": {
+   "nemotron-3-nano:4b": {
+    "parameters": "4.0B",
+    "quantization": "Q4_K_M"
+   },
+   "qwen3:4b-instruct-2507-q4_K_M": {
+    "parameters": "4.0B",
+    "quantization": "Q4_K_M"
+   }
+  }
+ }
+}

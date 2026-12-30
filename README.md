@@ -13,7 +13,8 @@ Every model gets compared with something simpler, on filings or jobs it has neve
 | Dec 27 | [Can a small GPT tell which job a line comes from?](day05-mini-gpt/README.md) | 62.4% right out of ten jobs, against 64.4% for counting shared words. Together they get 74.9%. |
 | Dec 28 | [Do 8 experts help a small GPT?](day06-mixture-of-experts/README.md) | A little: 4% better at predicting filings for the same work. A random table beat the learned router, and counting words still named the occupation best. |
 | Dec 29 | [Can rules read the pay and the workplace from a posting as well as a small model?](day07-posting-parser/README.md) | For pay, about: 87.0% exactly right, against 87.5% and 88.0% for two models on a laptop, and 89.5% together. For remote, hybrid or on-site, Nemotron won, 70.5% against 39.5%. |
-| Dec 30 | An agent that reads a public Greenhouse or Lever board | Next |
+| Dec 30 | [Can a small model read what a posting says about visa sponsorship?](day08-sponsorship-line/README.md) | Yes: Qwen got 92.5% right on 200 new postings and was never wrong when it said no or yes. A phrase list got 90.5%. Of 62,765 postings, 27% say no, and most of those ask for citizenship or a clearance without mentioning sponsorship or a visa. |
+| Dec 31 | A bullet rewriter with a truth check | Next |
 
 The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT and the mixture of experts use PyTorch. The posting parser is regular expressions, tested against two models run through Ollama.
 

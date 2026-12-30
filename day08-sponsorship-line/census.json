@@ -1,0 +1,147 @@
+{
+ "postings": 62765,
+ "employers": 1741,
+ "no_because": {
+  "sponsorship": 4498,
+  "citizenship, clearance or export rules": 12431
+ },
+ "citizenship_no_with_no_sponsorship_word_anywhere": 10857,
+ "employers_behind_the_no": {
+  "sponsorship": {
+   "employers": 283,
+   "fewest_making_half": 10
+  },
+  "citizenship, clearance or export rules": {
+   "employers": 231,
+   "fewest_making_half": 4
+  }
+ },
+ "phrase_list_alone": {
+  "not said": 44397,
+  "no": 17594,
+  "yes": 774
+ },
+ "known_misreadings": {
+  "we sponsor visas, though not for every role": {
+   "postings": 578,
+   "employers": 1
+  },
+  "an offer may depend on export authorization 'without sponsorship for an export license'": {
+   "postings": 306,
+   "employers": 3
+  },
+  "may not be able to support future H-1B sponsorship": {
+   "postings": 222,
+   "employers": 1
+  },
+  "does not require a security clearance": {
+   "postings": 3,
+   "employers": 2
+  }
+ },
+ "by_employer": {
+  "with_a_no": 485,
+  "with_a_yes": 57,
+  "never_yes_or_no": 1217,
+  "no_on_every_posting": 139,
+  "median_share_no": 0.0
+ },
+ "kinds": {
+  "All U.S. postings": {
+   "n": 62765,
+   "no": 16929,
+   "yes": 1130,
+   "not said": 44706,
+   "share_no": 0.2697,
+   "share_yes": 0.018
+  },
+  "Engineers and developers": {
+   "n": 21926,
+   "no": 7759,
+   "yes": 454,
+   "not said": 13713,
+   "share_no": 0.3539,
+   "share_yes": 0.0207
+  },
+  "Everything else": {
+   "n": 20108,
+   "no": 5172,
+   "yes": 284,
+   "not said": 14652,
+   "share_no": 0.2572,
+   "share_yes": 0.0141
+  },
+  "Sales and account managers": {
+   "n": 4513,
+   "no": 580,
+   "yes": 76,
+   "not said": 3857,
+   "share_no": 0.1285,
+   "share_yes": 0.0168
+  },
+  "Operations and programs": {
+   "n": 3795,
+   "no": 937,
+   "yes": 93,
+   "not said": 2765,
+   "share_no": 0.2469,
+   "share_yes": 0.0245
+  },
+  "Early career: interns and new graduates": {
+   "n": 2985,
+   "no": 867,
+   "yes": 45,
+   "not said": 2073,
+   "share_no": 0.2905,
+   "share_yes": 0.0151
+  },
+  "Analysts and data scientists": {
+   "n": 2314,
+   "no": 717,
+   "yes": 36,
+   "not said": 1561,
+   "share_no": 0.3099,
+   "share_yes": 0.0156
+  },
+  "Product and design": {
+   "n": 2106,
+   "no": 237,
+   "yes": 39,
+   "not said": 1830,
+   "share_no": 0.1125,
+   "share_yes": 0.0185
+  },
+  "Marketing and communications": {
+   "n": 1612,
+   "no": 222,
+   "yes": 39,
+   "not said": 1351,
+   "share_no": 0.1377,
+   "share_yes": 0.0242
+  },
+  "Finance and accounting": {
+   "n": 1430,
+   "no": 182,
+   "yes": 42,
+   "not said": 1206,
+   "share_no": 0.1273,
+   "share_yes": 0.0294
+  },
+  "People and recruiting": {
+   "n": 1140,
+   "no": 232,
+   "yes": 13,
+   "not said": 895,
+   "share_no": 0.2035,
+   "share_yes": 0.0114
+  },
+  "Health care": {
+   "n": 836,
+   "no": 24,
+   "yes": 9,
+   "not said": 803,
+   "share_no": 0.0287,
+   "share_yes": 0.0108
+  }
+ }
+}

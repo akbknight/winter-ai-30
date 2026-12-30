@@ -1,0 +1,18 @@
+Data Analyst, Revenue Operations
+Riverbend Outfitters (a made-up company) is looking for a data analyst to build the weekly revenue report and the dashboards our sales leaders use.
+
+What you'll do
+- Write SQL against our warehouse and keep the revenue tables clean.
+- Build and maintain dashboards in Power BI.
+- Answer questions from sales and finance, and explain the numbers in plain words.
+
+What we're looking for
+- 2+ years working with SQL and a BI tool.
+- Comfortable explaining a chart to people who don't work with data.
+
+Location: Denver, CO. Hybrid, in the office two days a week.
+Base salary: $68,000 - $82,000 per year.
+
+Candidates must be authorized to work in the United States. We are unable to sponsor or take over sponsorship of an employment visa for this role, now or in the future.
+
+Riverbend Outfitters is an equal opportunity employer. We do not discriminate on the basis of race, religion, sex, national origin, citizenship status, disability or veteran status.
