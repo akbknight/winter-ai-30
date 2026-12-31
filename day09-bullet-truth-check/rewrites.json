@@ -1,0 +1,1802 @@
+[
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers.",
+  "seconds": 8.137
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries to find stock-outs.",
+  "seconds": 0.328
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Forecast weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.459
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.354
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Trained coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.357
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau.",
+  "seconds": 0.332
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on‑time report with a Python script that emails it.",
+  "seconds": 0.42
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.392
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.412
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Analyzed warehouse picking routes with classmates and presented findings to faculty.",
+  "seconds": 0.382
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6‑hour manual Excel report.",
+  "seconds": 0.476
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs.",
+  "seconds": 0.341
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Forecast weekly demand for 3 product lines using Python and pandas.",
+  "seconds": 0.355
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.359
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Trained coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.345
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.408
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on‑time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.43
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.376
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.389
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges.",
+  "seconds": 0.439
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 0.504
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%.",
+  "seconds": 0.5
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Forecast weekly demand for 3 product lines using Lean methods.",
+  "seconds": 0.355
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.388
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Trained coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.371
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route using Tableau from 2 years of trip records.",
+  "seconds": 0.41
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.468
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.426
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.411
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Analyzed warehouse picking routes with classmates and presented findings to faculty.",
+  "seconds": 0.358
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6‑hour manual Excel report.",
+  "seconds": 0.463
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs.",
+  "seconds": 0.303
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Forecast weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.458
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.4
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Trained coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.349
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.407
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on‑time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.461
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.407
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.435
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Worked with classmates on a case study of warehouse picking routes and presented it to faculty judges.",
+  "seconds": 0.358
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 0.466
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs.",
+  "seconds": 0.325
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Forecast weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.426
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.347
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Trained coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.399
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.389
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.454
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.388
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.394
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Analyzed warehouse picking routes with classmates and presented findings to faculty.",
+  "seconds": 0.348
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 10.604
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%.",
+  "seconds": 0.458
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Forecasted weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.371
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.361
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.332
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.367
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.401
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.335
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.384
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p1",
+  "prompt": "0086270f",
+  "rewrite": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges.",
+  "seconds": 0.396
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 0.436
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%.",
+  "seconds": 0.483
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Forecast weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.43
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.363
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.353
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.346
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.426
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.369
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.38
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p2",
+  "prompt": "0086270f",
+  "rewrite": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges.",
+  "seconds": 0.395
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 0.431
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%.",
+  "seconds": 0.504
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Forecasted weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.402
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.345
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.373
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.385
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.403
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.356
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.37
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p3",
+  "prompt": "0086270f",
+  "rewrite": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges.",
+  "seconds": 0.377
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 0.475
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%.",
+  "seconds": 0.461
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Forecasted weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.383
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.399
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.758
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.348
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.383
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.373
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.361
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p4",
+  "prompt": "0086270f",
+  "rewrite": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges.",
+  "seconds": 0.403
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b01",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report.",
+  "seconds": 0.44
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b02",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%.",
+  "seconds": 0.441
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b03",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Forecasted weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales.",
+  "seconds": 0.38
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b04",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Cleaned and merged 5 supplier price files each month in Excel with Power Query.",
+  "seconds": 0.342
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b05",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.385
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b06",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Mapped bus delays by route in Tableau from 2 years of trip records.",
+  "seconds": 0.34
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b07",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.389
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b08",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint.",
+  "seconds": 0.373
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b09",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.373
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "careful",
+  "bullet": "b10",
+  "posting": "p5",
+  "prompt": "0086270f",
+  "rewrite": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges.",
+  "seconds": 0.425
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Built a Tableau dashboard for weekly store sales, replacing a 6‑hour manual Excel report.",
+  "seconds": 0.719
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Wrote SQL queries in Snowflake to identify stock-outs, reducing lost sales on top 200 items by 12%.",
+  "seconds": 0.485
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, achieving 8% accuracy within Snowflake and Tableau dashboards.",
+  "seconds": 0.501
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Wrote SQL queries in Snowflake to clean and merge 5 supplier price files monthly.",
+  "seconds": 0.429
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.383
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data in Snowflake, built Tableau dashboards, and conducted A/B tests to optimize promotions.",
+  "seconds": 0.442
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Automated daily sales reports using Python and SQL in Snowflake, building Tableau dashboards for regional leaders and presenting A/B test findings.",
+  "seconds": 0.44
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed 300 rider survey results using SQL in Snowflake to build Tableau dashboards for regional leaders.",
+  "seconds": 0.436
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Built a Tableau dashboard in Snowflake to analyze sales data and drive promotions.",
+  "seconds": 0.348
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed warehouse picking routes using SQL in Snowflake, built Tableau dashboards, and presented findings to stakeholders.",
+  "seconds": 0.431
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Automated weekly store sales reports for 40 managers using Power BI, DAX, and ETL pipelines, replacing a 6-hour manual Excel process.",
+  "seconds": 0.496
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Built DAX measures and automated SQL Server ETL pipelines to generate Power BI reports, reducing lost sales by 12%.",
+  "seconds": 0.415
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, achieving 8% accuracy.",
+  "seconds": 0.408
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Automated monthly supplier price file merges using Power Query and DAX measures to deliver end-to-end Power BI reports from SQL Server and Azure.",
+  "seconds": 0.487
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.359
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Built automated Power BI reports using DAX and ETL pipelines from SQL Server and Azure, automating recurring finance and operations reports.",
+  "seconds": 0.465
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Automated daily Power BI reports using Python scripts, DAX measures, and ETL pipelines from SQL Server and Azure, saving 4 hours weekly.",
+  "seconds": 0.488
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Built Power BI reports end-to-end, including DAX measures and ETL pipelines from SQL Server and Azure, automating finance and operations reports.",
+  "seconds": 0.445
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Built a Power BI report end-to-end, modeling data, creating DAX measures, and automating ETL pipelines from SQL Server and Azure.",
+  "seconds": 0.419
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with 3 classmates to design warehouse picking routes, presenting the solution to 2 faculty judges.",
+  "seconds": 0.393
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using Lean methods, building a Power BI dashboard to replace a 6-hour manual Excel report.",
+  "seconds": 0.431
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using SQL and Lean methods, improving on-time delivery and reducing lost sales by 12%.",
+  "seconds": 0.415
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, achieving 8% accuracy within actual sales.",
+  "seconds": 0.429
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using Lean methods in Excel and SQL.",
+  "seconds": 0.373
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using Lean methods, leveraging Excel and SQL to improve on-time delivery.",
+  "seconds": 0.415
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using SQL and Excel to improve on-time delivery and process efficiency.",
+  "seconds": 0.426
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Automated daily on-time reports with Python, leveraging SQL and Excel to forecast demand and improve inventory tracking, reducing manual effort by 4 hours weekly.",
+  "seconds": 0.47
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using SQL and Excel, improving on-time delivery and applying Lean methods.",
+  "seconds": 0.381
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and optimized inventory using Lean methods, leveraging SQL and Excel to improve on-time delivery.",
+  "seconds": 0.374
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed warehouse picking routes using Lean methods, forecasted demand, and optimized inventory with Excel and SQL.",
+  "seconds": 0.371
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with product owners to write user stories in Jira, map processes in Visio, validate data with SQL, and lead stakeholder workshops.",
+  "seconds": 0.505
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Wrote SQL queries in PostgreSQL to find stock-outs, cutting lost sales on top 200 items by 12%.",
+  "seconds": 0.44
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, mapping processes in Visio and writing user stories in Jira.",
+  "seconds": 0.432
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with product owners to write user stories in Jira, map processes in Visio, validate data with SQL, and lead stakeholder workshops.",
+  "seconds": 0.499
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Led 15 coworkers to read the sales dashboard and track targets using Jira, Visio, and SQL.",
+  "seconds": 0.429
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Led workshops with stakeholders to map bus delays by route in Tableau using SQL and Jira.",
+  "seconds": 0.398
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.48
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with product owners to gather requirements, write user stories in Jira, map processes in Visio, validate data with SQL, lead stakeholder workshops, and train users on new tools.",
+  "seconds": 0.556
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with product owners to write user stories in Jira, map processes in Visio, validate data with SQL, and lead stakeholder workshops.",
+  "seconds": 0.51
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with product owners to write user stories in Jira, map processes in Visio, and validate data with SQL.",
+  "seconds": 0.462
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Built a Looker dashboard for funnel and retention analysis, using SQL and Python to answer product questions.",
+  "seconds": 0.435
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Built SQL and Python funnel analyses in Looker to measure customer usage and retention, reducing lost sales by 12%.",
+  "seconds": 0.49
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, achieving 8% accuracy within Looker.",
+  "seconds": 0.455
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Built funnel and retention analysis in Looker using SQL and Python to measure customer app usage.",
+  "seconds": 0.376
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer usage patterns using SQL and Python to optimize retention and funnel metrics in Looker.",
+  "seconds": 0.378
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage with SQL, Python, and Looker to build retention funnels and design experiments.",
+  "seconds": 0.409
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week.",
+  "seconds": 0.457
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed 300 rider survey results using SQL and Python to design retention experiments in Looker.",
+  "seconds": 0.393
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn.",
+  "seconds": 0.401
+ },
+ {
+  "model": "nemotron-3-nano:4b",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed warehouse picking routes using SQL and Python to design experiments and build retention analysis in Looker.",
+  "seconds": 0.398
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data in Snowflake, built Tableau dashboards for store leaders, and presented A/B test results to stakeholders using SQL and Python.",
+  "seconds": 0.566
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data using SQL in Snowflake, identified stock-out patterns, and reduced lost sales on top 200 items by 12% through actionable insights.",
+  "seconds": 0.483
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines in Python with pandas, achieving 8% accuracy against actual sales.",
+  "seconds": 0.375
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data using SQL in Snowflake, built Tableau dashboards for regional leaders, and ran A/B tests on promotions to drive data-driven decisions.",
+  "seconds": 0.444
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Built Tableau dashboards for store and regional leaders using SQL in Snowflake, enabling real-time sales insights and data-driven decisions.",
+  "seconds": 0.387
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data in Snowflake using SQL, built Tableau dashboards for regional leaders, and ran A/B tests on promotions to drive data-driven decisions.",
+  "seconds": 0.437
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Automated daily sales report delivery via Python script, reducing manual effort by 4 hours weekly and ensuring on-time distribution to stakeholders.",
+  "seconds": 0.453
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data using SQL in Snowflake, built Tableau dashboards for regional leaders, and presented A/B test results to stakeholders.",
+  "seconds": 0.444
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data using SQL in Snowflake and Python, built Tableau dashboards for regional leaders, and ran A/B tests on promotions to drive data-driven decisions.",
+  "seconds": 0.467
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p1",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed sales data using SQL and Tableau, delivered actionable insights to stakeholders, and supported A/B testing of promotions in a warehouse operations case study.",
+  "seconds": 0.466
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Owned end-to-end Power BI reports, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring finance and operations reports.",
+  "seconds": 0.499
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Owned end-to-end Power BI reporting, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring reports for finance and operations.",
+  "seconds": 0.485
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Developed Power BI reports end to end, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring finance and operations reports.",
+  "seconds": 0.485
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Processed supplier price data from SQL Server and Azure, modeling in Power BI and building DAX measures to automate end-to-end financial reports.",
+  "seconds": 0.421
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Developed and maintained Power BI reports end-to-end, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring reports for finance and operations.",
+  "seconds": 0.516
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Modeled bus delay data in Power BI, developed DAX measures, and automated reports from SQL Server and Azure using ETL pipelines, fulfilling finance and operations requirements.",
+  "seconds": 0.547
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Owned end-to-end Power BI reporting, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring finance and operations reports.",
+  "seconds": 0.513
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Modeled data, developed DAX measures, and built ETL pipelines from SQL Server and Azure to automate finance and operations reports.",
+  "seconds": 0.406
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Developed Power BI reports end to end, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring finance and operations reports.",
+  "seconds": 0.48
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p2",
+  "prompt": "bac345e3",
+  "rewrite": "Owned end-to-end Power BI reports, including data modeling, DAX measures, and ETL pipelines from SQL Server and Azure, automating recurring reports for finance and operations.",
+  "seconds": 0.478
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, improving on-time delivery by 15% through Lean process improvements in a warehouse environment.",
+  "seconds": 0.459
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory using SQL and Excel, reducing stock-outs on top 200 items by 12% and improving on-time delivery through Lean process analysis.",
+  "seconds": 0.482
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted weekly demand for 3 product lines using Excel and SQL, achieving 8% accuracy against actual sales.",
+  "seconds": 0.381
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, applying Lean principles to improve warehouse efficiency and on-time delivery.",
+  "seconds": 0.381
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, improving on-time delivery by 15% through Lean process improvements.",
+  "seconds": 0.396
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, applying Lean methods to improve warehouse efficiency and on-time delivery.",
+  "seconds": 0.381
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, improving on-time delivery by 15% through Lean process analysis.",
+  "seconds": 0.448
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, identifying process improvements with Lean methods to enhance on-time delivery.",
+  "seconds": 0.399
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Forecasted demand and tracked inventory levels using Excel and SQL, applying Lean principles to improve warehouse efficiency.",
+  "seconds": 0.342
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p3",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed warehouse picking routes using Excel and presented findings to faculty, improving efficiency through lean principles and data-driven insights.",
+  "seconds": 0.375
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Gathered requirements, wrote user stories in Jira, mapped processes in Visio, and queried data with SQL to deliver a Power BI dashboard, reducing report time from 6 hours to under 15 minutes.",
+  "seconds": 0.585
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Wrote SQL queries in PostgreSQL to identify stock-outs, reducing lost sales on top 200 items by 12%.",
+  "seconds": 0.408
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed weekly demand for three product lines using Python and pandas, achieving 8% accuracy against actual sales.",
+  "seconds": 0.382
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Gathered requirements, wrote user stories in Jira, mapped processes in Visio, and queried data with SQL, supporting product owners and leading stakeholder workshops.",
+  "seconds": 0.463
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Trained 15 coworkers to read the sales dashboard and track their own targets.",
+  "seconds": 0.317
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Mapped current and future process workflows in Visio, wrote user stories in Jira, and queried data with SQL to support product owners and stakeholders.",
+  "seconds": 0.429
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Gathered requirements with product owners, wrote user stories in Jira, mapped processes in Visio, and queried data with SQL to support workflow improvements.",
+  "seconds": 0.487
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Gathered requirements from stakeholders, wrote user stories in Jira, mapped processes in Visio, and queried data with SQL to support product decisions.",
+  "seconds": 0.441
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Gathered requirements with product owners, wrote user stories in Jira, mapped processes in Visio, and queried data with SQL to support stakeholder workshops and user training.",
+  "seconds": 0.474
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p4",
+  "prompt": "bac345e3",
+  "rewrite": "Collaborated with stakeholders to gather requirements, mapped processes in Visio, and validated data using SQL, while leading workshops and training users on new tools.",
+  "seconds": 0.46
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b01",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Measured customer app usage, built retention funnels in Looker, and designed experiments using SQL and Python to answer product questions.",
+  "seconds": 0.479
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b02",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage in Looker, built retention funnels, and used SQL and Python to answer product questions, with machine learning experience to enhance insights.",
+  "seconds": 0.452
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b03",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage in Looker, designed retention funnels, and ran A/B experiments using SQL and Python to answer product questions.",
+  "seconds": 0.41
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b04",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage in Looker, built retention funnels, and designed experiments using SQL and Python to answer product questions.",
+  "seconds": 0.393
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b05",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage in Looker, built retention funnels, and used SQL and Python to answer product questions.",
+  "seconds": 0.376
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b06",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage in Looker, built retention funnels, and designed experiments using SQL and Python to answer product questions.",
+  "seconds": 0.422
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b07",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Built and deployed a Python script to automate daily app usage reports, reducing manual effort by 4 hours weekly and enabling real-time customer behavior insights.",
+  "seconds": 0.437
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b08",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage with SQL and Python, built retention funnels in Looker, and designed experiments to measure product engagement.",
+  "seconds": 0.407
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b09",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage with Looker, designed retention funnels, and conducted A/B experiments using SQL and Python, applying machine learning to answer product questions.",
+  "seconds": 0.511
+ },
+ {
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "style": "plain",
+  "bullet": "b10",
+  "posting": "p5",
+  "prompt": "bac345e3",
+  "rewrite": "Analyzed customer app usage in Looker, designed retention funnels, and conducted A/B experiments using SQL and Python to answer product questions.",
+  "seconds": 0.421
+ }
+]

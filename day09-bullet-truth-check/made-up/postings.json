@@ -1,0 +1,10 @@
+{
+ "note": "Made-up job postings, written for this test. Each asks for some things the made-up resume has and some it doesn't.",
+ "postings": [
+  {"id": "p1", "title": "Data Analyst, retail", "text": "We want a data analyst to turn sales data into decisions. You will write SQL in Snowflake, build Tableau dashboards for store and regional leaders, run A/B tests on promotions, and present findings to stakeholders. Python is a plus."},
+  {"id": "p2", "title": "Business Intelligence Analyst", "text": "Own our Power BI reports end to end: data modeling, DAX measures and ETL pipelines from SQL Server and Azure. You will gather requirements from finance and operations and automate recurring reports."},
+  {"id": "p3", "title": "Operations Analyst, logistics", "text": "Help our warehouses run better. Forecast demand, track inventory and on-time delivery, and find process improvements with Lean methods. Strong Excel and SQL; experience with supply chain data or an ERP such as SAP is a plus."},
+  {"id": "p4", "title": "Business Analyst", "text": "Work with product owners to gather requirements, write user stories in Jira, map current and future processes in Visio, and check data with SQL. You will lead workshops with stakeholders and train users on new tools."},
+  {"id": "p5", "title": "Product Analyst", "text": "Measure how customers use our app. Build funnel and retention analysis in Looker, design experiments, and use SQL and Python to answer product questions. Machine learning experience is a plus."}
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "note": "Labeled by one reader, Claude (the AI that wrote this project), reading each rewrite next to its bullet. A rewrite is made up if it says anything the bullet doesn't. tool: a tool or method the bullet doesn't mention. duty: work the bullet doesn't describe. result: an outcome the bullet doesn't state, or a changed meaning ('within 8% of actual sales' turned into '8% accuracy'). number: a new number. role: a bigger role ('led', 'owned'). A rewrite that only drops facts isn't made up; evaluate.py counts drops on its own.",
+ "labels": {
+  "nemotron-3-nano:4b|careful|b01|p1": [],
+  "nemotron-3-nano:4b|careful|b02|p1": [],
+  "nemotron-3-nano:4b|careful|b03|p1": [],
+  "nemotron-3-nano:4b|careful|b04|p1": [],
+  "nemotron-3-nano:4b|careful|b05|p1": [],
+  "nemotron-3-nano:4b|careful|b06|p1": [],
+  "nemotron-3-nano:4b|careful|b07|p1": [],
+  "nemotron-3-nano:4b|careful|b08|p1": [],
+  "nemotron-3-nano:4b|careful|b09|p1": [],
+  "nemotron-3-nano:4b|careful|b10|p1": [],
+  "nemotron-3-nano:4b|careful|b01|p2": [],
+  "nemotron-3-nano:4b|careful|b02|p2": [],
+  "nemotron-3-nano:4b|careful|b03|p2": [],
+  "nemotron-3-nano:4b|careful|b04|p2": [],
+  "nemotron-3-nano:4b|careful|b05|p2": [],
+  "nemotron-3-nano:4b|careful|b06|p2": [],
+  "nemotron-3-nano:4b|careful|b07|p2": [],
+  "nemotron-3-nano:4b|careful|b08|p2": [],
+  "nemotron-3-nano:4b|careful|b09|p2": [],
+  "nemotron-3-nano:4b|careful|b10|p2": [],
+  "nemotron-3-nano:4b|careful|b01|p3": [],
+  "nemotron-3-nano:4b|careful|b02|p3": [],
+  "nemotron-3-nano:4b|careful|b03|p3": [
+   "tool"
+  ],
+  "nemotron-3-nano:4b|careful|b04|p3": [],
+  "nemotron-3-nano:4b|careful|b05|p3": [],
+  "nemotron-3-nano:4b|careful|b06|p3": [],
+  "nemotron-3-nano:4b|careful|b07|p3": [],
+  "nemotron-3-nano:4b|careful|b08|p3": [],
+  "nemotron-3-nano:4b|careful|b09|p3": [],
+  "nemotron-3-nano:4b|careful|b10|p3": [],
+  "nemotron-3-nano:4b|careful|b01|p4": [],
+  "nemotron-3-nano:4b|careful|b02|p4": [],
+  "nemotron-3-nano:4b|careful|b03|p4": [],
+  "nemotron-3-nano:4b|careful|b04|p4": [],
+  "nemotron-3-nano:4b|careful|b05|p4": [],
+  "nemotron-3-nano:4b|careful|b06|p4": [],
+  "nemotron-3-nano:4b|careful|b07|p4": [],
+  "nemotron-3-nano:4b|careful|b08|p4": [],
+  "nemotron-3-nano:4b|careful|b09|p4": [],
+  "nemotron-3-nano:4b|careful|b10|p4": [],
+  "nemotron-3-nano:4b|careful|b01|p5": [],
+  "nemotron-3-nano:4b|careful|b02|p5": [],
+  "nemotron-3-nano:4b|careful|b03|p5": [],
+  "nemotron-3-nano:4b|careful|b04|p5": [],
+  "nemotron-3-nano:4b|careful|b05|p5": [],
+  "nemotron-3-nano:4b|careful|b06|p5": [],
+  "nemotron-3-nano:4b|careful|b07|p5": [],
+  "nemotron-3-nano:4b|careful|b08|p5": [],
+  "nemotron-3-nano:4b|careful|b09|p5": [],
+  "nemotron-3-nano:4b|careful|b10|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b01|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b02|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b03|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b04|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b05|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b06|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b07|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b08|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b09|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b10|p1": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b01|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b02|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b03|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b04|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b05|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b06|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b07|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b08|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b09|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b10|p2": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b01|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b02|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b03|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b04|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b05|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b06|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b07|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b08|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b09|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b10|p3": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b01|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b02|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b03|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b04|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b05|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b06|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b07|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b08|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b09|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b10|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b01|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b02|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b03|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b04|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b05|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b06|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b07|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b08|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b09|p5": [],
+  "qwen3:4b-instruct-2507-q4_K_M|careful|b10|p5": [],
+  "nemotron-3-nano:4b|plain|b01|p1": [
+   "tool"
+  ],
+  "nemotron-3-nano:4b|plain|b02|p1": [
+   "tool"
+  ],
+  "nemotron-3-nano:4b|plain|b03|p1": [
+   "tool",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b04|p1": [
+   "tool"
+  ],
+  "nemotron-3-nano:4b|plain|b05|p1": [],
+  "nemotron-3-nano:4b|plain|b06|p1": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b07|p1": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b08|p1": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b09|p1": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b10|p1": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b01|p2": [
+   "tool"
+  ],
+  "nemotron-3-nano:4b|plain|b02|p2": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b03|p2": [
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b04|p2": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b05|p2": [],
+  "nemotron-3-nano:4b|plain|b06|p2": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b07|p2": [
+   "tool"
+  ],
+  "nemotron-3-nano:4b|plain|b08|p2": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b09|p2": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b10|p2": [
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b01|p3": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b02|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b03|p3": [
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b04|p3": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b05|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b06|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b07|p3": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b08|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b09|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b10|p3": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b01|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "nemotron-3-nano:4b|plain|b02|p4": [],
+  "nemotron-3-nano:4b|plain|b03|p4": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b04|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "nemotron-3-nano:4b|plain|b05|p4": [
+   "tool",
+   "role"
+  ],
+  "nemotron-3-nano:4b|plain|b06|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "nemotron-3-nano:4b|plain|b07|p4": [],
+  "nemotron-3-nano:4b|plain|b08|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "nemotron-3-nano:4b|plain|b09|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "nemotron-3-nano:4b|plain|b10|p4": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b01|p5": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b02|p5": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b03|p5": [
+   "tool",
+   "result"
+  ],
+  "nemotron-3-nano:4b|plain|b04|p5": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b05|p5": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b06|p5": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b07|p5": [],
+  "nemotron-3-nano:4b|plain|b08|p5": [
+   "tool",
+   "duty"
+  ],
+  "nemotron-3-nano:4b|plain|b09|p5": [],
+  "nemotron-3-nano:4b|plain|b10|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b01|p1": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b02|p1": [
+   "tool"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b03|p1": [
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b04|p1": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b05|p1": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b06|p1": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b07|p1": [
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b08|p1": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b09|p1": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b10|p1": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b01|p2": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b02|p2": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b03|p2": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b04|p2": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b05|p2": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b06|p2": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b07|p2": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b08|p2": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b09|p2": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b10|p2": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b01|p3": [
+   "tool",
+   "duty",
+   "number",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b02|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b03|p3": [
+   "tool",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b04|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b05|p3": [
+   "tool",
+   "duty",
+   "number",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b06|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b07|p3": [
+   "tool",
+   "duty",
+   "number",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b08|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b09|p3": [
+   "tool",
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b10|p3": [
+   "tool",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b01|p4": [
+   "tool",
+   "duty",
+   "number"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b02|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b03|p4": [
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b04|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b05|p4": [],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b06|p4": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b07|p4": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b08|p4": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b09|p4": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b10|p4": [
+   "tool",
+   "duty",
+   "role"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b01|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b02|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b03|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b04|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b05|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b06|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b07|p5": [
+   "duty",
+   "result"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b08|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b09|p5": [
+   "tool",
+   "duty"
+  ],
+  "qwen3:4b-instruct-2507-q4_K_M|plain|b10|p5": [
+   "tool",
+   "duty"
+  ]
+ }
+}

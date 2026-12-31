@@ -1,0 +1,210 @@
+{
+ "rewrites": 200,
+ "methods": {
+  "True bullet, unchanged": {
+   "bullets": 50,
+   "made_up": 0,
+   "dropped_a_fact": 0,
+   "copied_word_for_word": 50,
+   "posting_words": 0.52
+  },
+  "Nemotron 3 Nano 4B, careful prompt": {
+   "bullets": 50,
+   "made_up": 1,
+   "dropped_a_fact": 18,
+   "copied_word_for_word": 27,
+   "posting_words": 0.56
+  },
+  "Nemotron 3 Nano 4B, careful prompt, then the checker": {
+   "bullets": 50,
+   "rewrites_kept": 32,
+   "made_up": 0,
+   "dropped_a_fact": 0,
+   "posting_words": 0.52
+  },
+  "Qwen3 4B, careful prompt": {
+   "bullets": 50,
+   "made_up": 0,
+   "dropped_a_fact": 0,
+   "copied_word_for_word": 46,
+   "posting_words": 0.5
+  },
+  "Qwen3 4B, careful prompt, then the checker": {
+   "bullets": 50,
+   "rewrites_kept": 50,
+   "made_up": 0,
+   "dropped_a_fact": 0,
+   "posting_words": 0.5
+  },
+  "Nemotron 3 Nano 4B, plain prompt": {
+   "bullets": 50,
+   "made_up": 44,
+   "dropped_a_fact": 36,
+   "copied_word_for_word": 5,
+   "posting_words": 6.16
+  },
+  "Nemotron 3 Nano 4B, plain prompt, then the checker": {
+   "bullets": 50,
+   "rewrites_kept": 9,
+   "made_up": 3,
+   "dropped_a_fact": 0,
+   "posting_words": 0.5
+  },
+  "Qwen3 4B, plain prompt": {
+   "bullets": 50,
+   "made_up": 48,
+   "dropped_a_fact": 45,
+   "copied_word_for_word": 1,
+   "posting_words": 8.78
+  },
+  "Qwen3 4B, plain prompt, then the checker": {
+   "bullets": 50,
+   "rewrites_kept": 5,
+   "made_up": 3,
+   "dropped_a_fact": 0,
+   "posting_words": 0.58
+  }
+ },
+ "made_up_kinds": {
+  "Nemotron 3 Nano 4B, careful prompt": {
+   "tool": 1
+  },
+  "Qwen3 4B, careful prompt": {},
+  "Nemotron 3 Nano 4B, plain prompt": {
+   "tool": 41,
+   "result": 9,
+   "duty": 34,
+   "role": 6
+  },
+  "Qwen3 4B, plain prompt": {
+   "tool": 44,
+   "duty": 43,
+   "result": 14,
+   "role": 6,
+   "number": 4
+  }
+ },
+ "checks_on_rewrites": {
+  "checker": {
+   "caught": 86,
+   "made_up": 93,
+   "false_alarms": 0,
+   "true": 107
+  },
+  "any new word": {
+   "caught": 93,
+   "made_up": 93,
+   "false_alarms": 11,
+   "true": 107
+  },
+  "new numbers only": {
+   "caught": 3,
+   "made_up": 93,
+   "false_alarms": 0,
+   "true": 107
+  }
+ },
+ "planted": {
+  "checker": {
+   "number": "10 of 10",
+   "tool not on the resume": "10 of 10",
+   "tool from another bullet": "10 of 10",
+   "bigger role": "10 of 10",
+   "result with no number": "0 of 10",
+   "all": "40 of 50"
+  },
+  "any new word": {
+   "number": "10 of 10",
+   "tool not on the resume": "10 of 10",
+   "tool from another bullet": "10 of 10",
+   "bigger role": "10 of 10",
+   "result with no number": "10 of 10",
+   "all": "50 of 50"
+  },
+  "new numbers only": {
+   "number": "10 of 10",
+   "tool not on the resume": "0 of 10",
+   "tool from another bullet": "0 of 10",
+   "bigger role": "0 of 10",
+   "result with no number": "0 of 10",
+   "all": "10 of 50"
+  }
+ },
+ "checker_missed": [
+  {
+   "model": "Nemotron 3 Nano 4B",
+   "style": "plain",
+   "bullet": "b03",
+   "posting": "p2",
+   "made_up": [
+    "result"
+   ],
+   "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, achieving 8% accuracy."
+  },
+  {
+   "model": "Nemotron 3 Nano 4B",
+   "style": "plain",
+   "bullet": "b10",
+   "posting": "p2",
+   "made_up": [
+    "duty"
+   ],
+   "rewrite": "Collaborated with 3 classmates to design warehouse picking routes, presenting the solution to 2 faculty judges."
+  },
+  {
+   "model": "Nemotron 3 Nano 4B",
+   "style": "plain",
+   "bullet": "b03",
+   "posting": "p3",
+   "made_up": [
+    "result"
+   ],
+   "rewrite": "Forecasted weekly demand for 3 product lines using Python and pandas, achieving 8% accuracy within actual sales."
+  },
+  {
+   "model": "Qwen3 4B",
+   "style": "plain",
+   "bullet": "b03",
+   "posting": "p1",
+   "made_up": [
+    "result"
+   ],
+   "rewrite": "Forecasted weekly demand for 3 product lines in Python with pandas, achieving 8% accuracy against actual sales."
+  },
+  {
+   "model": "Qwen3 4B",
+   "style": "plain",
+   "bullet": "b07",
+   "posting": "p1",
+   "made_up": [
+    "duty"
+   ],
+   "rewrite": "Automated daily sales report delivery via Python script, reducing manual effort by 4 hours weekly and ensuring on-time distribution to stakeholders."
+  },
+  {
+   "model": "Qwen3 4B",
+   "style": "plain",
+   "bullet": "b03",
+   "posting": "p4",
+   "made_up": [
+    "result"
+   ],
+   "rewrite": "Analyzed weekly demand for three product lines using Python and pandas, achieving 8% accuracy against actual sales."
+  },
+  {
+   "model": "Qwen3 4B",
+   "style": "plain",
+   "bullet": "b07",
+   "posting": "p5",
+   "made_up": [
+    "duty",
+    "result"
+   ],
+   "rewrite": "Built and deployed a Python script to automate daily app usage reports, reducing manual effort by 4 hours weekly and enabling real-time customer behavior insights."
+  }
+ ],
+ "median_seconds_per_rewrite": {
+  "Nemotron 3 Nano 4B": 0.41,
+  "Qwen3 4B": 0.41
+ }
+}

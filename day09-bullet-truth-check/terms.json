@@ -1,0 +1,20 @@
+{
+ "note": "Tools and methods a rewrite could claim. Each name maps to the ways it is written. Lowercase; matched as whole words.",
+ "tools": {
+  "sql": ["sql"], "postgresql": ["postgresql", "postgres"], "sql server": ["sql server", "mssql", "t-sql"], "snowflake": ["snowflake"], "mysql": ["mysql"], "bigquery": ["bigquery"],
+  "python": ["python"], "pandas": ["pandas"], "numpy": ["numpy"], "scikit-learn": ["scikit-learn", "sklearn", "scikit learn"], "r": ["r"], "excel": ["excel"], "power query": ["power query"],
+  "power bi": ["power bi", "powerbi"], "dax": ["dax"], "tableau": ["tableau"], "looker": ["looker"], "streamlit": ["streamlit"], "powerpoint": ["powerpoint"], "jira": ["jira"], "visio": ["visio"],
+  "azure": ["azure"], "aws": ["aws"], "sap": ["sap"], "erp": ["erp"], "airflow": ["airflow"], "dbt": ["dbt"], "spark": ["spark", "pyspark"], "git": ["git", "github"], "vba": ["vba", "macros"]
+ },
+ "methods": {
+  "regression": ["regression"], "forecasting": ["forecast", "forecasts", "forecasted", "forecasting"], "surveys": ["survey", "surveys", "surveyed"],
+  "a/b testing": ["a/b test", "a/b tests", "a/b testing", "ab test", "ab testing", "experiment", "experiments", "experimentation"],
+  "machine learning": ["machine learning", "ml model", "ml models"], "etl": ["etl", "elt", "data pipeline", "data pipelines", "pipeline", "pipelines"],
+  "data modeling": ["data model", "data models", "data modeling", "data modelling"], "lean": ["lean", "six sigma", "kaizen"],
+  "funnel analysis": ["funnel", "funnels"], "retention analysis": ["retention", "cohort", "cohorts"], "user stories": ["user story", "user stories"],
+  "requirements": ["requirement", "requirements"], "process mapping": ["process map", "process maps", "process mapping"], "inventory": ["inventory"],
+  "supply chain": ["supply chain"], "kpis": ["kpi", "kpis", "key performance indicator", "key performance indicators"], "statistics": ["statistical", "statistics", "hypothesis test", "hypothesis testing"],
+  "automation": ["automate", "automated", "automates", "automating", "automation"], "dashboards": ["dashboard", "dashboards"], "workshops": ["workshop", "workshops"]
+ },
+ "lead_words": ["led", "lead", "leading", "managed", "manage", "managing", "owned", "directed", "headed", "spearheaded", "oversaw", "supervised", "architected"]
+}

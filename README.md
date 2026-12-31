@@ -14,7 +14,8 @@ Every model gets compared with something simpler, on filings or jobs it has neve
 | Dec 28 | [Do 8 experts help a small GPT?](day06-mixture-of-experts/README.md) | A little: 4% better at predicting filings for the same work. A random table beat the learned router, and counting words still named the occupation best. |
 | Dec 29 | [Can rules read the pay and the workplace from a posting as well as a small model?](day07-posting-parser/README.md) | For pay, about: 87.0% exactly right, against 87.5% and 88.0% for two models on a laptop, and 89.5% together. For remote, hybrid or on-site, Nemotron won, 70.5% against 39.5%. |
 | Dec 30 | [Can a small model read what a posting says about visa sponsorship?](day08-sponsorship-line/README.md) | Yes: Qwen got 92.5% right on 200 new postings and was never wrong when it said no or yes. A phrase list got 90.5%. Of 62,765 postings, 27% say no, and most of those ask for citizenship or a clearance without mentioning sponsorship or a visa. |
-| Dec 31 | A bullet rewriter with a truth check | Next |
+| Dec 31 | [Can a small model rewrite resume bullets for a job without making things up?](day09-bullet-truth-check/README.md) | Not when asked the usual way: 92 of 100 rewrites made something up. A checker caught 86 of the 93, and leaving the bullet alone did best |
+| Jan 1 | Which skills show up together in job postings | Next |
 
 The neural net and the attention layer are written in numpy, with tests that check the backpropagation against measured slopes. The GPT and the mixture of experts use PyTorch. The posting parser is regular expressions, tested against two models run through Ollama.
 

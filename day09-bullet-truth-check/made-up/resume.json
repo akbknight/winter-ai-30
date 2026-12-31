@@ -1,0 +1,17 @@
+{
+ "note": "A made-up person. Every name, number and employer here is invented for this test.",
+ "name": "Riley Chen",
+ "skills": ["SQL", "PostgreSQL", "Python", "pandas", "scikit-learn", "Excel", "Power Query", "Power BI", "Tableau", "Streamlit", "PowerPoint", "regression", "forecasting", "surveys"],
+ "bullets": [
+  {"id": "b01", "where": "Northwind Grocers, Data Analyst", "text": "Built a Power BI dashboard of weekly store sales for 40 store managers, replacing a 6-hour manual Excel report."},
+  {"id": "b02", "where": "Northwind Grocers, Data Analyst", "text": "Wrote SQL queries in PostgreSQL to find stock-outs, which cut lost sales on the top 200 items by 12%."},
+  {"id": "b03", "where": "Northwind Grocers, Data Analyst", "text": "Forecast weekly demand for 3 product lines in Python with pandas, coming within 8% of actual sales."},
+  {"id": "b04", "where": "Northwind Grocers, Data Analyst", "text": "Cleaned and merged 5 supplier price files each month in Excel with Power Query."},
+  {"id": "b05", "where": "Northwind Grocers, Data Analyst", "text": "Trained 15 coworkers to read the sales dashboard and track their own targets."},
+  {"id": "b06", "where": "Harbor City Transit, Operations Intern", "text": "Mapped bus delays by route in Tableau from 2 years of trip records."},
+  {"id": "b07", "where": "Harbor City Transit, Operations Intern", "text": "Automated a daily on-time report with a Python script that emails it, saving about 4 hours a week."},
+  {"id": "b08", "where": "Harbor City Transit, Operations Intern", "text": "Surveyed 300 riders and summarized the results for the planning team in PowerPoint."},
+  {"id": "b09", "where": "Course project", "text": "Built a Streamlit app that prices rental listings with a linear regression model in scikit-learn."},
+  {"id": "b10", "where": "Course project", "text": "Worked with 3 classmates on a case study of warehouse picking routes and presented it to 2 faculty judges."}
+ ]
+}
